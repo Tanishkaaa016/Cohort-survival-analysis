@@ -1,0 +1,8 @@
+step,criterion,n
+1,All survey participants,101316
+2,Age 20+,55081
+3,Examined,52398
+4,"Eligible for mortality follow-up, with follow-up time",52276
+5,Not pregnant,50808
+6,Diabetes status known,50774
+7,Complete covariates,44853
